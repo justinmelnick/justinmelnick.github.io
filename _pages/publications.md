@@ -63,6 +63,10 @@ System: Evidence from Free Allowance Allocation. _Journal of Political Instituti
 
    [[manuscript]](https://justinmelnick.github.io/papers/scam/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/scam/appendix.pdf) 
 
+- Kennard, Amanda and Justin Melnick. 2026. The Political Economy of Green Instrument Choice: Competing for Influence Amidst Technological Change.
+
+   [[manuscript]](https://justinmelnick.github.io/papers/technology/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/technology/appendix.pdf) 
+
 - Melnick, Justin and Alastair Smith. 2026. Staying in Power, Cutting the Power: Leader Tenure and Electricity Distribution.
 
    [[manuscript]](https://justinmelnick.github.io/papers/electricity/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/electricity/appendix.pdf) 
