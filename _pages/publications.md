@@ -20,7 +20,7 @@ nav_order: 2
 
 <h3>peer-reviewed articles</h3>
 
-- Kennard, Amanda and Justin Melnick. 2026. Expansion and Diversion in Global Green Markets: Evidence from Green Industrial Policy Announcements. Accepted, _Economics & Politics_.
+- Kennard, Amanda and Justin Melnick. 2026. Expansion versus Diversion in Global Green Markets: Evidence from Green Industrial Policy Announcements. Accepted, _Economics & Politics_.
 
    [[manuscript]](https://justinmelnick.github.io/papers/scam/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/scam/appendix.pdf) 
 
@@ -59,7 +59,7 @@ System: Evidence from Free Allowance Allocation. _Journal of Political Instituti
 
    [[manuscript]](https://justinmelnick.github.io/papers/inaction/paper.pdf)  [[appendix]](https://justinmelnick.github.io/papers/inaction/appendix.pdf)
 
-- Melnick, Justin. 2026. Strategic Obfuscation in International Benchmarking. (revise and resubmit, _International Studies Quarterly_) 
+- Melnick, Justin. 2026. Strategic Obfuscation in International Pledgemaking. (revise and resubmit, _International Studies Quarterly_) 
 
    [[manuscript]](https://justinmelnick.github.io/papers/pledge/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/pledge/appendix.pdf) 
 
