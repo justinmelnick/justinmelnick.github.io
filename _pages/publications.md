@@ -20,6 +20,10 @@ nav_order: 2
 
 <h3>peer-reviewed articles</h3>
 
+- Kennard, Amanda and Justin Melnick. 2026. Expansion and Diversion in Global Green Markets: Evidence from Green Industrial Policy Announcements. Accepted, _Economics & Politics_.
+
+   [[manuscript]](https://justinmelnick.github.io/papers/scam/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/scam/appendix.pdf) 
+
 - Melnick, Justin. 2026. Green Party Vote Shares and Public Support for Climate Policy. Forthcoming, _Environmental Politics_.
 
    [[journal]](https://doi.org/10.1080/09644016.2026.2732571)   [[pre-print]](https://justinmelnick.github.io/papers/greens/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/greens/appendix.pdf) 
@@ -58,10 +62,6 @@ System: Evidence from Free Allowance Allocation. _Journal of Political Instituti
 - Melnick, Justin. 2026. Strategic Obfuscation in International Benchmarking. (revise and resubmit, _International Studies Quarterly_) 
 
    [[manuscript]](https://justinmelnick.github.io/papers/pledge/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/pledge/appendix.pdf) 
-
-- Kennard, Amanda and Justin Melnick. 2026. Expansion and Diversion in Global Green Markets: Evidence from Green Industrial Policy Announcements. (revise and resubmit, _Economics & Politics_) 
-
-   [[manuscript]](https://justinmelnick.github.io/papers/scam/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/scam/appendix.pdf) 
 
 - Kennard, Amanda and Justin Melnick. 2026. The Political Economy of Green Instrument Choice: Competing for Influence Amidst Technological Change.
 
