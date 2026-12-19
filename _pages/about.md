@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: princeton_new.JPG
+  image: tahoe.JPG
   image_circular: true # crops the image to make it circular
   address: >
     <p></p>
