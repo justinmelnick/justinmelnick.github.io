@@ -22,7 +22,7 @@ nav_order: 2
 
 - Kennard, Amanda and Justin Melnick. 2026. Expansion versus Diversion in Global Green Markets: Evidence from Green Industrial Policy Announcements. Forthcoming, _Economics & Politics_.
 
-   [[journal]](http://doi.org/10.1111/ecpo.70085)   [[manuscript]](https://justinmelnick.github.io/papers/scam/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/scam/appendix.pdf) 
+   [[journal]](http://doi.org/10.1111/ecpo.70085)   [[pre-print]](https://justinmelnick.github.io/papers/scam/paper.pdf)   [[appendix]](https://justinmelnick.github.io/papers/scam/appendix.pdf) 
 
 - Melnick, Justin. 2026. Green Party Vote Shares and Public Support for Climate Policy. Forthcoming, _Environmental Politics_.
 
